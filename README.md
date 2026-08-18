@@ -7,6 +7,7 @@ cd wallet-service
 ```
 ## Запуск через Docker Compose
 ```bash
+cp config.env.tmp config.env
 docker-compose up -d
 ```
 ## Проверка статуса
